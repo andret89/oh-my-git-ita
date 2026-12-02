@@ -3,9 +3,9 @@ cards = checkout commit-auto reset-hard rebase
 
 [description]
 
-Okay - Salta vuori che risparmiare tempo al mattino utilizzando universi paralleli è contro il regolamento dell'International Time Travel Association. Dovrai svolgere i tuoi compiti in sequenza dopotutto.
+Okay - Salta fuori che risparmiare tempo al mattino utilizzando universi paralleli è contro il regolamento dell'International Time Travel Association. Dovrai svolgere i tuoi compiti in sequenza dopotutto.
 
-Vedi la carta "rebase"? Quando la trascini su di un commit, copierà dopo di esso tutti gli eventi della linea temporale su cui ti trovi! In questo modo crei una linea temporale chiara e pulita dove visiti tutti e tre i negozzi.
+Vedi la carta "rebase"? Quando la trascini su di un commit, copierà dopo di esso tutti gli eventi della linea temporale su cui ti trovi! In questo modo crei una linea temporale chiara e pulita dove visiti tutti e tre i negozi.
 
 Nuovamente, vogliamo rendere questa la nostra realtà di base - il ramo "main" dovrebbe puntare a quella linea temporale!
 
@@ -44,7 +44,7 @@ Hai del caffe.
 
 Non hai una ciambella." > you
 git add .
-git commit -m "Compri un pò di caffe"
+git commit -m "Compri un po' di caffe"
 
 echo "Non hai una baguette.
 
@@ -59,7 +59,7 @@ echo "Non hai una baguette
 
 Non hai caffe.
 
-Hai una ciamebella." > you
+Hai una ciambella." > you
 git add .
 git commit -m "Compri una ciambella"
 
@@ -81,6 +81,6 @@ git checkout --detach main
 
 [congrats]
 
-Nota come gli altri commit e linee temporali siano ancora li - se qualcosa va storto, puoi ancora tornare in dietro.
+Nota come gli altri commit e linee temporali siano ancora lì - se qualcosa va storto, puoi sempre tornare indietro.
 
-E' davvero difficile *distruggere* le cose con la tua macchina del tempo.
+È davvero difficile *distruggere* le cose con la tua macchina del tempo.

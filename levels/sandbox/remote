@@ -1,22 +1,22 @@
-title = Sandbox with a remote
+title = Sandbox con un remoto
 cards = checkout commit-auto pull fetch push
 
 [description]
 
-Here's a sandbox with a remote! Try pulling, fetching, or pushing!
+Ecco una sandbox con un repository remoto! Prova a fare pull, fetch o push!
 
-How can you push tags and branches on a remote? How can you delete them again?
+Come puoi inviare tag e branch a un remoto? E come puoi cancellarli di nuovo?
 
 [setup yours]
 
-echo "Line 1" > essay
+echo "Riga 1" > essay
 git add .
-git commit -m "Initial commit"
+git commit -m "Commit iniziale"
 
 git push -u friend main
 
 [setup friend]
 
 git checkout main
-echo "Line 2" >> essay
-git commit -am "Another line"
+echo "Riga 2" >> essay
+git commit -am "Un'altra riga"

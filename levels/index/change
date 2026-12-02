@@ -3,7 +3,7 @@ cards = add commit
 
 [description]
 
-Quando cambiamo i files l'indice non cambia da solo. Dobbiamo usare `git add` per aggiornare l'indice alla nuova versione del file..
+Quando modifichiamo i file, l'indice non cambia da solo. Dobbiamo usare `git add` per aggiornare l'indice alla nuova versione del file.
 
 Proviamoci!
 

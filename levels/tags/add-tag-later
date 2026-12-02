@@ -3,8 +3,8 @@ cards = checkout commit-auto merge reset-hard
 
 [description]
 
-Ma cosa succede se ti dimentichi di etichettare il corrente commit?
-No c'è problema! Puoi etichettare i vecchi commit tramite
+Ma cosa succede se ti dimentichi di etichettare il commit corrente?
+Non c'è problema! Puoi etichettare i vecchi commit tramite
 
     git tag <tag-name> <commit-hash>
 
@@ -47,4 +47,4 @@ test "$(git show v1 -s --format=%h)" = "$(git show HEAD~1 -s --format=%h)"
 
 [congrats]
 
-Motlo bene :)
+Molto bene :)

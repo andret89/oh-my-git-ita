@@ -47,7 +47,7 @@
     {
         "id": "merge",
         "command": "git merge [commit, ref]",
-        "description": "Unisci la sequenza temporale specificata alla tua. Se necessario, creerà un commit di unione."
+        "description": "Unisci la linea temporale specificata alla tua. Se necessario, creerà un commit di unione."
     },
     {
         "id": "merge-abort",
@@ -57,32 +57,32 @@
     {
         "id": "rebase",
         "command": "git rebase [commit]",
-        "description": "Metti gli eventi nella sequenza temporale corrente sopra quella specificata."
+        "description": "Metti gli eventi nella linea temporale corrente sopra quella specificata."
     },
     {
         "id": "pull",
         "command": "git pull",
-        "description": "Ottieni la versione di qualcun altro della sequenza temporale attuale e prova a unirla alla tua."
+        "description": "Ottieni la versione di qualcun altro della linea temporale attuale e prova a unirla alla tua."
     },
     {
         "id": "fetch",
         "command": "git fetch [remote]",
-        "description": "Ottieni la versione di qualcun altro della sequenza temporale attuale."
+        "description": "Ottieni la versione di qualcun altro della linea temporale attuale."
     },
     {
         "id": "push",
         "command": "git push",
-        "description": "Dai la cronologia attuale a qualcun altro."
+        "description": "Invia la tua linea temporale attuale a qualcun altro."
     },
     {
         "id": "rebase-interactive",
         "command": "git rebase -i [commit]",
-        "description": "Apporta modifiche agli eventi nella sequenza temporale corrente, torna al commit in cui lo trascini."
+        "description": "Apporta modifiche agli eventi nella linea temporale corrente, torna al commit in cui lo trascini."
     },
     {
         "id": "rebase-continue",
         "command": "git rebase --continue",
-        "description": "Continua il processo di ribasamento attuale."
+        "description": "Continua il rebase in corso."
     },
     {
         "id": "reset-hard",
@@ -102,7 +102,7 @@
     {
         "id": "cherry-pick",
         "command": "git cherry-pick [commit]",
-        "description": "Ripeti l'azione specificata nella sequenza temporale corrente."
+        "description": "Ripeti l'azione specificata nella linea temporale corrente."
     },
     {
         "id": "revert",
@@ -147,7 +147,7 @@
     {
         "id": "branch",
         "command": "git branch [string]",
-        "description": "Crea una nuova filiale nella tua posizione attuale."
+        "description": "Crea un nuovo ramo nella tua posizione attuale."
     },
     {
         "id": "branch-delete",
@@ -157,7 +157,7 @@
     {
         "id": "reflog",
         "command": "git reflog [ref, head]",
-        "description": "Visualizza un registro dei punti a cui ha puntato l'arbitro in passato."
+        "description": "Visualizza un registro dei punti a cui ha puntato HEAD in passato."
     },
     {
         "id": "file-new",

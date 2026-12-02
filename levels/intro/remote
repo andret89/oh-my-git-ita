@@ -1,19 +1,19 @@
-title = Dai lavoriamo tutti assieme
+title = Dai, lavoriamo tutti assieme
 cards = pull commit-auto push
 
 [description]
 
 Aggiungi il tuo nome nella nostra lista di studenti!
 
-Ho già un secondo "commit" nella mia macchina del tempo - Dai lavoriamo tutti assieme!
+Ho già un secondo "commit" nella mia macchina del tempo - dai, lavoriamo tutti assieme!
 
 [cli]
 
-Per tornare in dietro alle vecchie istruzioni, puoi premere la freccia in alto o in basso. In questo modo non devi digitare, nuovamente, le istruzioni.
+Per tornare ai comandi precedenti, puoi premere la freccia in alto o in basso. In questo modo non devi riscriverli ogni volta.
 
 [congrats]
 
-Benvenuto nella scuola del viaggio nel tepo! :) Ci vediamo domani per la tua prima lezione!
+Benvenuto nella scuola del viaggio nel tempo! :) Ci vediamo domani per la tua prima lezione!
 
 [setup]
 

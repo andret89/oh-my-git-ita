@@ -3,7 +3,7 @@ cards = checkout commit-auto merge
 
 [description]
 
-Ecco un trucco per domire un pò più a lungo: svolgi tutte le tue attività mattutine in universi paralleli, e poi uniscile!
+Ecco un trucco per dormire un po' più a lungo: svolgi tutte le tue attività mattutine in universi paralleli, e poi uniscile!
 
 [setup]
 
@@ -39,7 +39,7 @@ Hai caffe.
 
 Non hai una ciambella." > you
 git add .
-git commit -m "Compri un pò di caffe"
+git commit -m "Compri un po' di caffe"
 
 echo "Non hai una baguette.
 

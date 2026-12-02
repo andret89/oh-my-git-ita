@@ -3,21 +3,21 @@ cards = pull push commit-auto checkout
 
 [description]
 
-Quando lavori con un repositor remoto, le etichette non sono messe o prese automaticamente.
+Quando lavori con un repository remoto, le etichette non vengono inviate né scaricate automaticamente.
 
 Puoi inviare un tag con
     git push <remote> <tag-name>
-O tutti i tags con
+O tutti i tag con
     git push <remote> --tags
 
-Rimuovere i tags nel repository remoto con
+Rimuovi i tag nel repository remoto con
     git push <remote> --delete <tag-name>
     
-Puoi anche sincronizzare 
+Puoi anche sincronizzarli con 
     git fetch <remote> --prune --prune-tags
 
 
-Aggiungere un nome di tag "v2" nell'ultimo commit ed inviarlo nel remoto, anche prendere il tag "v1" in quello locale.
+Aggiungi un tag chiamato "v2" all'ultimo commit e invialo al remoto, poi scarica in locale il tag "v1".
 [setup yours]
 
 git checkout main
