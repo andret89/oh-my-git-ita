@@ -104,7 +104,7 @@ func command_done(cmd):
 	
 	if cmd.output.length() <= 1000:
 		output.text = output.text + "$ " + cmd.command + "\n" + cmd.output
-		game.notify("This is your terminal! All commands are executed here, and you can see their output. You can also type your own commands here!", self, "terminal")
+		game.notify("Questo è il tuo terminale! Qui vengono eseguiti tutti i comandi e puoi vederne l'output. Puoi anche digitare i tuoi comandi!", self, "terminal")
 	else:
 		$Pager/Text.text = cmd.output
 		$Pager.popup()

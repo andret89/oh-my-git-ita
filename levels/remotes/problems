@@ -3,7 +3,7 @@ cards = checkout add pull push commit-auto merge
 
 [description]
 
-Entrambi, tu ed il tuo amico, avete lavorato sullo stesso file e volete sincronizare!
+Sia tu che il tuo amico avete lavorato sullo stesso file e volete sincronizzarvi!
 
 [setup yours]
 

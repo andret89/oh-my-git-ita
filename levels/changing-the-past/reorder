@@ -6,7 +6,7 @@ cards = checkout commit-auto reset-hard rebase-interactive cherry-pick
 Oops, guarda c'è qualcosa di incasinato qui. Puoi rimettere gli eventi nel corretto ordine?
 
 Ci sono due modi per farlo: Puoi trascinare la carta "interactive rebase" sul commit precedente a quello che vuoi cambiare, poi riordinare le linee nel file che si apre e salvarlo.
-Oppure puoi reimpostare il tag principale al primo commit, quindi selezionare i singoli commit (cherry-pick) nell'ordine desiderato. Hai carte per entrambe i modi!
+Oppure puoi reimpostare il ramo principale al primo commit, quindi selezionare i singoli commit (cherry-pick) nell'ordine desiderato. Hai carte per entrambi i modi!
 
 [setup]
 
@@ -74,4 +74,4 @@ git commit -am "Ti metti la maglia"
 
 [congrats]
 
-Sentiti libero di resettare il livello e provare l'altra strategia! Qual'è quella che preferisci?
+Sentiti libero di resettare il livello e provare l'altra strategia! Quale preferisci?

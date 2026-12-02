@@ -1,26 +1,26 @@
-title = Sandbox with three commits
+title = Sandbox con tre commit
 cards = checkout add reset-file checkout-file commit merge rebase
 
 [setup]
 
-echo "You wake up." > you
+echo "Ti svegli." > you
 git add .
-git commit -m "The beginning"
+git commit -m "L'inizio"
 
-echo "You drink coffee." >> you
-git commit -am "First things first"
+echo "Bevi il caffè." >> you
+git commit -am "Prima le cose importanti"
 
-echo "You hear a knock on the door." >> you
-git commit -am "Who's there?"
+echo "Senti bussare alla porta." >> you
+git commit -am "Chi è?"
 
 git branch not_main
 
 [description]
 
-Here's a sandbox you can play around in.
+Ecco una sandbox in cui puoi sperimentare liberamente.
 
-You can use both the playing cards, as well as the terminal. This is a real Git terminal! Fun things to try:
+Puoi usare sia le carte da gioco sia il terminale. È un vero terminale Git! Ecco qualche idea divertente da provare:
 
-- Make a commit that merges three timelines together at once!
-- Create and delete some tags!
-- Make a timeline that's completely independent of the rest!
+- Crea un commit che unisce tre linee temporali in una volta sola!
+- Crea e cancella qualche tag!
+- Crea una linea temporale completamente indipendente dal resto!

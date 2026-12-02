@@ -3,19 +3,19 @@ cards = checkout commit-auto merge reset-hard
 
 [description]
 
-Uno dei tuoi colleghi ha fatto un casino qui e ha messo le branches nelle line temporali sbagliate!
+Uno dei tuoi colleghi ha fatto un casino qui e ha messo le branches nelle linee temporali sbagliate!
 
 Potresti cancellare e ricreare queste branches - ma puoi anche muoverle direttamente in un differente commit usando:
 
     git checkout
 
-nel nome della branch e poi usare
+sul nome della branch e poi usare
 
     git reset --hard
 
-nel commit dove vuoi che la branch vada.
+sul commit dove vuoi che la branch vada.
 
-La ciambella è nella branch giusto ma la linea temporale è incompleta - fai *mangiare* la ciambella a quella branch!
+La ciambella è nella branch giusta, ma la linea temporale è incompleta - fai *mangiare* la ciambella a quella branch!
 
 [setup]
 

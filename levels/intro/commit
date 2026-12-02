@@ -5,7 +5,7 @@ cards = commit-auto
 
 Puoi usare la tua macchina del tempo per scattare istantanee degli oggetti intorno a te! Qui puoi metterlo in pratica!
 
-(Il tuo insegnante versa un pò di acqua nel bicchiere)
+(Il tuo insegnante versa un po' d'acqua nel bicchiere)
 
 [cli]
 Nuovamente, al posto di usare le carte, puoi scrivere i comandi, che sono stampati sulle carte, nel terminale in basso! 
@@ -29,4 +29,4 @@ git rev-parse HEAD^ && ! test "$(git show main:glass)" = "Il bicchiere è bieno 
 
 [congrats]
 
-Perfetto! Puoi provare a creare altri "commit". Quando ti sentirai a posto, premi su "Next Level".
+Perfetto! Puoi provare a creare altri "commit". Quando ti sentirai a posto, premi su "Prossimo livello".

@@ -3,7 +3,7 @@ cards = checkout commit-auto merge reset-hard
 
 [description]
 
-Hai aggiunto molte ectichette? Non c'è problema! Cancellali con
+Hai aggiunto troppe etichette? Non c'è problema! Cancellale con
 
     git tag -d <tag-name>
     

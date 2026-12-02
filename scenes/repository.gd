@@ -89,7 +89,7 @@ func set_label(new_label):
 			$Rows/RepoVis/SeparatorLine/DropArea.queue_free()
 			$Rows/RepoVis/SeparatorLine.hide()
 		else:
-			game.notify("This is the time machine of another person! To interact with it, you need special commands!", self, "remote")
+			game.notify("Questa è la macchina del tempo di un'altra persona! Per interagire con lei servono comandi speciali!", self, "remote")
 		label_node.text = new_label
 
 func random_position():

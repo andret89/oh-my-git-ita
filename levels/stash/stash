@@ -1,12 +1,12 @@
-title = Stashing
+title = Mettere da parte (stash)
 cards = checkout commit-auto merge reset-hard
 
 [description]
 
-You will encounter situations in which you are working on your project but you need to
-put your current changes aside temporarily. To do so, you can use the stash function. Use
+Ti capiterà di lavorare al tuo progetto e di dover mettere da parte temporaneamente
+le modifiche in corso. Per farlo, puoi usare la funzione stash (la "scorta"). Usa
     git stash push 
-to add your current changes to the stash stack.
+per aggiungere le modifiche attuali alla pila della scorta.
 
 ---
 tipp1
@@ -17,23 +17,23 @@ tipp3
 
 [setup]
 
-echo "Apple Pie:" > recipe
+echo "Torta di mele:" > recipe
 
 git add .
-git commit -m "creating a recipe"
+git commit -m "Creo una ricetta"
 
-echo "- 4 Apples" >> recipe
+echo "- 4 mele" >> recipe
 
 git add .
-git commit -m "Adding ingredients"
+git commit -m "Aggiungo gli ingredienti"
 
-echo "- 500g Flour" >> recipe
+echo "- 500 g di farina" >> recipe
 
 git checkout main
 
 [win]
 
-# Did you stash the current changes?
+# Hai messo da parte le modifiche attuali?
 test "$(git stash list | wc -l)" -ge 1
 
 [actions]
@@ -42,4 +42,4 @@ test "$(git stash list | wc -l)" -ge 1
 
 [congrats]
 
-Nice stash you got there! :)
+Bella scorta che hai lì! :)

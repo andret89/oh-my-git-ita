@@ -4,13 +4,13 @@ cards = file-delete
 [description]
 
 Il primo giorno alla Scuola del viaggio nel tempo sta per finire e tu ricevi le chiavi della tua stanza.
-Eccitatissimo apri la porta giusto per vedere... ragnatele! Ragnatele ovunque!
+Emozionatissimo, apri la porta giusto per vedere... ragnatele! Ragnatele ovunque!
 
-Cava tutte le ragnatele che puoi trovare con la carta remove!
+Togli tutte le ragnatele che puoi trovare con la carta remove!
 
 [cli]
 
-Nella line di comando, puoi facilmente eliminare tutti i file che finiscono in "web" usando il comando:
+Nella linea di comando, puoi facilmente eliminare tutti i file che finiscono in "web" usando il comando:
 
     rm *web
 
@@ -33,4 +33,4 @@ ls | grep bed
 
 [congrats]
 
-Guarda la tua stanza adesso è davvero ordinata ed accogliente! Il momento per disfare le valige!
+Guarda, adesso la tua stanza è davvero ordinata e accogliente! È il momento di disfare le valigie!

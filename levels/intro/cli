@@ -1,4 +1,4 @@
-title = La line di comando
+title = La linea di comando
 cards = 
 
 [description]
@@ -9,7 +9,7 @@ Queste carte da gioco sono state disegnate per essere usate e ricordate facilmen
 
 Ma c'è un'altra via per interagire con Git:
 
-Prova a digitare `git init` nel terminale qui sotto e premere il pulsante Enter!
+Prova a digitare `git init` nel terminale qui sotto e premere il tasto Invio!
 
 [setup]
 
@@ -22,6 +22,6 @@ test -d .git
 
 [congrats]
 
-Perfetto! Al posto di usare le carte da gioco, puoi anche fare tutto dalla line di comando!
+Perfetto! Al posto di usare le carte da gioco, puoi anche fare tutto dalla linea di comando!
 
-La line di comando e piuttosto potente! A volte, puoi usarla per risolvere le attività più velocemente che con l'interfaccia grafica.
+La linea di comando è piuttosto potente! A volte, puoi usarla per risolvere le attività più velocemente che con l'interfaccia grafica.

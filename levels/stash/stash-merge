@@ -3,10 +3,10 @@ cards = checkout commit-auto merge reset-hard
 
 [description]
 
-Quando vuoi riapplicare i cambiamenti ma hai continuato a lavora nei tuoi file, potresti ricevere un conflitto di unione! Facciamo un pò di pratica con questa situazione.
+Quando vuoi riapplicare i cambiamenti ma hai continuato a lavorare sui tuoi file, potresti ricevere un conflitto di unione! Facciamo un po' di pratica con questa situazione.
 Fai uscire le modifiche dalla scorta con
     git stash pop
-e risolvi i conflitti di unione. Invia la soluzione dei cambiamenti e dopo pulisci la scorta.
+e risolvi i conflitti di unione. Fai il commit della soluzione e poi svuota la scorta.
 
 ---
 tipp1
@@ -50,4 +50,4 @@ test "$(git stash list | wc -l)" -eq 0
 
 [congrats]
 
-Yay, hai riavuto le tue modifiche in dietro! :)
+Yay, hai riavuto le tue modifiche! :)
